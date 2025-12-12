@@ -2,10 +2,6 @@
 
 Panduan ini menjelaskan cara menjalankan aplikasi pada mesin lokal, teknologi yang digunakan, versi yang direkomendasikan, dan informasi penting lainnya.
 
-Deskripsi singkat
-
-Proyek ini berisi aplikasi web. Dokumen ini fokus pada langkah-langkah menjalankan dan menyebarkan aplikasi serta informasi yang sering dibutuhkan oleh pengembang.
-
 Teknologi dan versi yang direkomendasikan
 
 - Node.js: 18.x (LTS) atau lebih baru
@@ -64,16 +60,9 @@ Troubleshooting umum
 - Jika port sudah terpakai: ubah nilai PORT di `.env.local` atau hentikan proses yang memakai port tersebut.
 - Jika ada kesalahan saat runtime, periksa log konsol untuk pesan error dan cek konfigurasi lingkungan.
 
-Kontribusi
-
-- Terima kasih atas kontribusinya. Untuk kontribusi kecil: buat branch baru, lakukan perubahan, dan buka pull request dengan deskripsi perubahan.
-- Sertakan deskripsi singkat dan langkah reproduksi bila perubahan memperbaiki bug.
 
 Informasi lisensi dan kontak
 
 - Periksa file LICENSE di repositori untuk detail lisensi.
-- Penanggung jawab / pembuat: ferdinann
+- Pembuat: ferdinann
 
-Catatan terakhir
-
-- README ini ditulis untuk memudahkan pengembang lain menjalankan proyek ini secara lokal. Periksa file konfigurasi (package.json, .env.example) untuk informasi paling akurat tentang dependensi dan variabel lingkungan.
