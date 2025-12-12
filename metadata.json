@@ -1,0 +1,5 @@
+{
+  "name": "FerdinanStore",
+  "description": "A modern e-commerce platform featuring product filtering, variant selection, cart management, and WhatsApp checkout integration.",
+  "requestFramePermissions": []
+}
